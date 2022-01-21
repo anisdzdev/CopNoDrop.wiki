@@ -4,7 +4,7 @@ Welcome to the SOEN341 meeting minutes logger!
  **Website Idea**
 Create an E-commerce website, that is fully functional.
 
-                            # **-------- SPRINT 1 ---------**
+#                              -------- SPRINT 1 ---------
 
 **Meeting #1** January 14, 2022 - 6:00pm
 
