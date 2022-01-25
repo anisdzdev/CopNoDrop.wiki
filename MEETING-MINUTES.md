@@ -33,4 +33,4 @@ Conclusions after first meeting with TA:
 - There should be a section for "my orders"
 - For payment you can use shopify, but we dont have to go this far. it could be just boxes to enter name, address, etc...
 
-We have decided to use Anugular.
+We have decided to use Angular.
