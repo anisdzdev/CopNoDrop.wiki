@@ -16,6 +16,8 @@ Meetings will be conducted twice a week.
 AVAILABILITIES Monday Evening - After 6:00 AND Saturday Evening - After 5:00
 
 
+***
+
 **Meeting #2** January 21, 2022 - 1:15pm
 
 Conclusions after first meeting with TA:
