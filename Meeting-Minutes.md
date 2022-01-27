@@ -32,6 +32,7 @@ Conclusions after first meeting with TA:
 - For payment you can use shopify, but we dont have to go this far. it could be just boxes to enter name, address, etc...
 
 We have decided to use Angular.
+
 Setup backend and frontend folders before next meeting.
 
 #                              -------- SPRINT 2 ---------
