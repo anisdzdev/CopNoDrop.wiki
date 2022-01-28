@@ -37,7 +37,7 @@ Setup backend and frontend folders before next meeting.
 
 #                              -------- SPRINT 2 ---------
 
-**Meeting #1** January 14, 2022 - 1:15pm
+**Meeting #1** January 28, 2022 - 1:15pm
 
 * We have created a draft cite map 
  https://app.moqups.com/4fMw4TKHvA/view/page/ae0baca9d
