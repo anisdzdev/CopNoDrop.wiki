@@ -37,4 +37,12 @@ Setup backend and frontend folders before next meeting.
 
 #                              -------- SPRINT 2 ---------
 
+**Meeting #1** January 14, 2022 - 1:15pm
+
+* We have created a draft cite map
+![](https://app.moqups.com/4fMw4TKHvA/view/page/ae0baca9d)
+* Discussed about core features that can be done for Sprint 2 assessment like: login page, main page...
+* For the order page of a seller, a button on top right can preview as buyer.
+* Several ideas for the UI design, talked about possible templates.
+
 
