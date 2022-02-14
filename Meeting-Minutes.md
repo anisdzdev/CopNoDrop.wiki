@@ -46,15 +46,16 @@ Setup backend and frontend folders before next meeting.
 * Several ideas for the UI design, talked about possible templates.
 
 **Meeting #1** February 14, 2022 - 1:15pm
-**Add story points/ ideal time**
-**push changes tagged with task**
-**complete add product**
-**Start with category list**
-**start with product list**
-**start with product description**
-**User Model**
-**Product Model**
-**Order Model**
+
+* Add story points/ ideal time
+* push changes tagged with task
+* complete add product
+* Start with category list
+* start with product list
+* start with product description
+* User Model
+* Product Model
+* Order Model
 
 
 
