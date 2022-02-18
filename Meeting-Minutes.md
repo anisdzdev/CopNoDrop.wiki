@@ -45,7 +45,25 @@ Setup backend and frontend folders before next meeting.
 * For the order page of a seller, a button on top right can preview as buyer.
 * Several ideas for the UI design, talked about possible templates.
 
-**Meeting #2** February 14, 2022 - 1:15pm
+**Meeting #2** February 7, 2022 - 6:00pm
+Decided which core feature to finish for sprint two and whic feature to start with.
+we will finish the cart component and have major progress on the rest of the website.
+
+**components to be implemented and finished:**
+1. cart (cart should be dynamic)
+2. login
+
+**components to have major progress on:**
+1. home page
+2. shopping page
+3. product page
+4. header
+5. footer
+6. seller page
+7. product page
+
+
+**Meeting #3** February 11, 2022 - 1:15pm
 
 * Add story points/ ideal time
 * push changes tagged with task
@@ -56,6 +74,14 @@ Setup backend and frontend folders before next meeting.
 * User Model
 * Product Model
 * Order Model
+
+**Meeting #4** February 14, 2022 - 6:30pm
+discussed progress on tasks and checked if anyone needs help.
+
+**Meeting #5** February 15, 2022 - 4:30pm
+had a meeting with the backend responsible people to add some things to the API.
+added the PUT API and added the quantity to the products API
+
 
 
 
