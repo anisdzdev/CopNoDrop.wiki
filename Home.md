@@ -1,9 +1,15 @@
 # CopNoDrop wiki!
 
-Sprint 1 Features: 
+## Sprint 1 Features: 
 
 Sprint 1 was mainly concentrated on design and structuring of the project. We have discussed the technologies we wanted to use, we have decided the following: 
 1. Use Angular for frontend
 2. Use Express and NodeJS for backend
 3. Use MongoDB for the database.
+
+## Sprint 2 Features: 
+
+The start of sprint 2 was deciding the features that we want to start working with for the sprint, and the task separation. We have decided to do the following: 
+1. Implement the add to cart feature
+2. Implement the browse products by categories feature
 
