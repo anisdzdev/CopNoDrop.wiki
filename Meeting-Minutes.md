@@ -46,6 +46,7 @@ Setup backend and frontend folders before next meeting.
 * Several ideas for the UI design, talked about possible templates.
 
 **Meeting #2** February 7, 2022 - 6:00pm
+
 Decided which core feature to finish for sprint two and whic feature to start with.
 we will finish the cart component and have major progress on the rest of the website.
 
@@ -76,9 +77,11 @@ we will finish the cart component and have major progress on the rest of the web
 * Order Model
 
 **Meeting #4** February 14, 2022 - 6:30pm
+
 discussed progress on tasks and checked if anyone needs help.
 
 **Meeting #5** February 15, 2022 - 4:30pm
+
 had a meeting with the backend responsible people to add some things to the API.
 added the PUT API and added the quantity to the products API
 
