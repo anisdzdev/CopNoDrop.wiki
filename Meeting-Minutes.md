@@ -65,25 +65,26 @@ we will finish the cart component and have major progress on the rest of the web
 
 
 **Meeting #3** February 11, 2022 - 1:15pm
-
-* Add story points/ ideal time
+In this meeting we have emphasized on the following features/implementation: 
 * push changes tagged with task
 * complete add product
 * Start with category list
 * start with product list
 * start with product description
-* User Model
-* Product Model
-* Order Model
+* User Model: Create the user scheme to match it with front-end and backend
+* Product Model: Create the product scheme to match it with front-end and backend
+* Order Model: Create the order scheme to match it with front-end and backend
 
-**Meeting #4** February 14, 2022 - 6:30pm
+**Meeting #4** February 14, 2022 - 10:00pm
 
-discussed progress on tasks and checked if anyone needs help.
+Discussed the progress of each contributor and made sure that everyone is able to create a pull request, close their issues and add a reviewer for the pull request. 
 
-**Meeting #5** February 15, 2022 - 4:30pm
+**Meeting #4** February 17, 2022 - 6:30pm
 
-had a meeting with the backend responsible people to add some things to the API.
-added the PUT API and added the quantity to the products API
+Made sure that everyone made their pull requests to merge all the branches to the main branch. 
+The progress of this sprint met our expectations, the cart component is complete, products can be added to cart, quantities can be modified and elements can be removed from the cart
+
+
 
 
 
