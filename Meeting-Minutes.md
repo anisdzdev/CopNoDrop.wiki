@@ -79,7 +79,7 @@ In this meeting we have emphasized on the following features/implementation:
 
 Discussed the progress of each contributor and made sure that everyone is able to create a pull request, close their issues and add a reviewer for the pull request. 
 
-**Meeting #4** February 17, 2022 - 6:30pm
+**Meeting #5** February 17, 2022 - 6:30pm
 
 Made sure that everyone made their pull requests to merge all the branches to the main branch. 
 The progress of this sprint met our expectations, the cart component is complete, products can be added to cart, quantities can be modified and elements can be removed from the cart
