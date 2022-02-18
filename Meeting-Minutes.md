@@ -51,8 +51,8 @@ Decided which core feature to finish for sprint two and whic feature to start wi
 we will finish the cart component and have major progress on the rest of the website.
 
 **components to be implemented and finished:**
-1. cart (cart should be dynamic)
-2. login
+1. add to cart (cart should be dynamic)
+2. Add products by the seller
 
 **components to have major progress on:**
 1. home page
