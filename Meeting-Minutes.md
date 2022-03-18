@@ -102,12 +102,12 @@ We have organized the sprint in the following format:
 Finishing those task shall complete the core features that we have received from the initial requirements.
 
 **Meeting #2** March 5, 2022 - 4:30pm
+
 In this meeting we have discussed the progress of each contributor and made sure the everyone has the tools and is able to complete their tasks on time.
 
-**Meeting #3** March 5, 2022 - 7:00pm
-In this meeting we have discussed the progress of each contributor and made sure the everyone has the tools and is able to complete their tasks on time.
 
 **Meeting #4** March 17, 2022 - 9:00pm
+
 This was the last meeting of the sprint, everyone showed their progress. Few bugs were shown that will pushed to sprint 4.
 Note: The whole flow is working and can be visualized except few minor bugs
 
