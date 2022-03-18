@@ -87,6 +87,58 @@ The progress of this sprint met our expectations, the cart component is complete
 
 
 
+#                              -------- SPRINT 2 ---------
+
+**Meeting #1** January 28, 2022 - 1:15pm
+
+* We have created a draft cite map 
+ https://app.moqups.com/4fMw4TKHvA/view/page/ae0baca9d
+* Discussed about core features that can be done for Sprint 2 assessment like: login page, main page...
+* For the order page of a seller, a button on top right can preview as buyer.
+* Several ideas for the UI design, talked about possible templates.
+
+**Meeting #2** February 7, 2022 - 6:00pm
+
+Decided which core feature to finish for sprint two and whic feature to start with.
+we will finish the cart component and have major progress on the rest of the website.
+
+**components to be implemented and finished:**
+1. add to cart (cart should be dynamic)
+2. Add products by the seller
+
+**components to have major progress on:**
+1. home page
+2. shopping page
+3. product page
+4. header
+5. footer
+6. seller page
+7. product page
+
+
+**Meeting #3** February 11, 2022 - 1:15pm
+In this meeting we have emphasized on the following features/implementation: 
+* push changes tagged with task
+* complete add product
+* Start with category list
+* start with product list
+* start with product description
+* User Model: Create the user scheme to match it with front-end and backend
+* Product Model: Create the product scheme to match it with front-end and backend
+* Order Model: Create the order scheme to match it with front-end and backend
+
+**Meeting #4** February 14, 2022 - 10:00pm
+
+Discussed the progress of each contributor and made sure that everyone is able to create a pull request, close their issues and add a reviewer for the pull request. 
+
+**Meeting #5** February 17, 2022 - 6:30pm
+
+Made sure that everyone made their pull requests to merge all the branches to the main branch. 
+The progress of this sprint met our expectations, the cart component is complete, products can be added to cart, quantities can be modified and elements can be removed from the cart
+
+
+
+
 
 
 
