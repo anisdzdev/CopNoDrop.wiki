@@ -112,3 +112,38 @@ This was the last meeting of the sprint, everyone showed their progress. Few bug
 Note: The whole flow is working and can be visualized except few minor bugs
 
 
+
+
+#                              -------- SPRINT 4 ---------
+
+**Meeting #1** March 20, 2022 - 2:30pm
+
+In this meeting we only discussed on our performance in Sprint 3 and summarized on the features we are focusing on in Sprint 4.
+
+**Meeting #2** March 29, 2022 - 9:30pm
+
+**Authentication:**
+- Success and Error messages on SignIn/signup 
+- Inputs width 
+- Links redirections - routerLink="/auth/signup"
+**Seller:**
+- Canceled order not showing
+- Ship order with success message
+- Form validation
+**Buyer**
+- Cancel orders with success message
+- List of orders 
+
+**Meeting #3** April 4, 2022 - 9:00pm
+
+This meeting is 4 days away from the due date. We mainly discussed the requirements for sprint 4.
+Setting up MongoDB for a few teammates for accessing database.
+
+**Meeting #4** April 4, 2022 - 9:40pm
+
+This is the final meeting before the deadline.
+Several important things are discussed:
+- A few bugs that still need to be fixed
+- Documentation
+- Presentation style and slides
+- Checking sprint 4 requirements.
