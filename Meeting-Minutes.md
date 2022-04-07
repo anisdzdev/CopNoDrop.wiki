@@ -132,7 +132,7 @@ In this meeting we only discussed on our performance in Sprint 3 and summarized 
 - Ship order with success message
 - Form validation
 
-**Buyer**
+**Buyer:**
 - Cancel orders with success message
 - List of orders 
 
