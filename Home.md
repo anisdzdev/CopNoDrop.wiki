@@ -2,7 +2,7 @@
 
 ## Sprint 1 Features: 
 
-Sprint 1 was mainly concentrated on design and structuring of the project. We have discussed the technologies we wanted to use, we have decided the following: 
+Sprint 1 was mainly concentrated on the design and structuring of the project. We have discussed the technologies we wanted to use, we have decided on the following: 
 1. Use Angular for frontend
 2. Use Express and NodeJS for backend
 3. Use MongoDB for the database.
@@ -15,10 +15,12 @@ The start of sprint 2 was deciding the features that we want to start working wi
 
 ## Sprint 3 Features: 
 
-The start of sprint 2 was deciding the features that we want to start working with for the sprint, and completion of the features that were already started in sprint 2, in addition to the bugs related to some tasks.
+The start of sprint 2 was deciding the features that we want to start working with for the sprint, and completing of the features that were already started in sprint 2, in addition to the bugs related to some tasks.
 The features that will be added to the project during the sprint are the following:
 1. The buyer is able to process an order 
 2. The buyer is able to use his credit card to process the transaction
 3. The buyer is able to view his orders and cancel unshipped orders.
+
+## Sprint 4 Features: 
 
 
