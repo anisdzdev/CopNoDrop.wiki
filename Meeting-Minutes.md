@@ -126,10 +126,12 @@ In this meeting we only discussed on our performance in Sprint 3 and summarized 
 - Success and Error messages on SignIn/signup 
 - Inputs width 
 - Links redirections - routerLink="/auth/signup"
+
 **Seller:**
 - Canceled order not showing
 - Ship order with success message
 - Form validation
+
 **Buyer**
 - Cancel orders with success message
 - List of orders 
